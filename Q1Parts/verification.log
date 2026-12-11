@@ -1,0 +1,27 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Q1Parts/Continuation.lean
+Checking Q1Parts/Arithmetic.lean
+Checking Q1Parts/OrderBound.lean
+Checking Q1Parts/Reciprocity.lean
+Checking Q1Parts/SignedEquation.lean
+Checking Q1Parts/Factorization.lean
+Checking Q1Parts/Assemble.lean
+'Q1Parts.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.orderBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.signedCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.squareFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.orderTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.orderTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.squareFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.orderBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q1Parts.signedCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+The proof term of OMA.solution uses the results of all six subproblems.

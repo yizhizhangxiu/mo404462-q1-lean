@@ -1,6 +1,10 @@
 # MO404462 Q1 完整 Lean 证明
 
 对题面给出的 24 次多项式的根域，Dedekind ζ 函数在 $s=1/2$ 的零点恰为二阶。
+也就是说，$\zeta_K(1/2)=\zeta'_K(1/2)=0$，且 $\zeta''_K(1/2)\ne 0$。[MathOverflow 原题](https://mathoverflow.net/questions/404462/double-zero-at-1-2-of-zeta-function-of-number-field) · [官方 Lean 题面](statement/mo-404462.lean)
+
+[六个子问题与逐项证明](Q1Parts/README.md) · [从子问题合成官方原题](Q1Parts/Assemble.lean) · [编译与公理审计记录](Q1Parts/verification.log) · [两个可独立编译的算术证书](standalone/README.md)
+
 `MO404462FLTQ1.lean` 给出原题的 `q1_native`，并证明每个满足原题理想级数条件的延拓在中心的解析阶都等于 2。
 `q1-official-target-audit.log` 记录了直接使用官方题面时的 `OMA.solution` 与中心阶定理的公理审计。`q1-unramified-*.log` 记录了不分歧互反律路线在三个对象目录中的核验。
 

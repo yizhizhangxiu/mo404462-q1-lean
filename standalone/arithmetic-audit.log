@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'MO404462Q1.definingPolynomial_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.definingPolynomial_signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_prime_factorization_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_prime_factorization_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_discriminant_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
