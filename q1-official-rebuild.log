@@ -1,0 +1,1015 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking MO404462Final.lean
+'MO404462Final.numeric_lt_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Final.final_of_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Final.fifthKernel_pair_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Final.bound_of_paired_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MO404462Target.lean
+OMAStatements/S_mo_404462.lean:31:8: warning: declaration uses `sorry`
+Checking MO404462IdealSeries.lean
+Checking MO404462Jet.lean
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Checking MO404462Completion.lean
+Checking MO404462Bridge.lean
+Checking MO404462Arch.lean
+Checking MO404462Mellin.lean
+Checking MO404462NormalSeries.lean
+Checking MO404462Audit.lean
+'MO404462Q1.hasSum_dedekindZeta_ideals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.continuation_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.isContinuation_zetaOfCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.zetaOfCompletion_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.thetaCompletion_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.isContinuation_of_thetaMellin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.hasSum_hadamard_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.center_le_zeroSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.hasSum_primePowerJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.hasSum_primePowerJet_of_locallyUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.hasSum_primePowerJet_of_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.primeParts_le_eulerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.jet_archLogDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.euler_completion_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.center_bound_of_expansions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_of_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MO404462PolynomialCertificate.lean
+Checking MO404462Inclusions.lean
+Checking MO404462Subfields.lean
+Checking MO404462Field.lean
+Checking MO404462QuarticCertificate.lean
+Checking MO404462SexticCertificate.lean
+Checking MO404462QuarticExtension.lean
+Checking MO404462QuarticReal.lean
+Checking MO404462DiscriminantDivisibility.lean
+Checking MO404462ResultantCertificate.lean
+Checking MO404462FiniteSplitting.lean
+Checking MO404462OcticGenerators.lean
+Checking MO404462PolynomialDiscriminants.lean
+Checking MO404462PowerBasisDiscriminant.lean
+Checking MO404462TensorDiscriminant.lean
+Checking MO404462RootTensor.lean
+Checking MO404462MonicOrders.lean
+Checking MO404462ResidueProduct.lean
+Checking MO404462OrderReduction.lean
+Checking MO404462DoubleOrders.lean
+Checking MO404462SplitResidue.lean
+Checking MO404462TargetSplitting.lean
+Checking MO404462TargetDiscriminant.lean
+Checking MO404462QuarticDiscriminant.lean
+Checking MO404462QuarticFrobenius.lean
+Checking MO404462QuarticProduct.lean
+Checking MO404462QuarticArchimedean.lean
+Checking MO404462FiniteDifferent.lean
+Checking MO404462QuarticIdele.lean
+Checking MO404462TowerEuler.lean
+Checking MO404462QuadraticTower.lean
+Checking MO404462QuadraticFrobenius.lean
+Checking MO404462QuarticLocalEuler.lean
+Checking MO404462QuarticTowerEuler.lean
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:235:58: warning: This simp argument is unused:
+  conj_trivial
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct, PiLp.inner_apply, RCLike.inner_apply, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:595:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:817:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:826:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:827:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:833:47: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mulVec, dotProduct, q₀, mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:835:22: warning: This simp argument is unused:
+  Fin.sum_univ_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dotProduct]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:861:77: warning: This simp argument is unused:
+  hDy
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.neg_mulVec, Matrix.add_mulVec, ← Matrix.mulVec_mulVec, hq0, Matrix.mulVec_smul, hq0T, hiD,
+    smul_mulVec, Matrix.one_mulVec, Pi.add_apply, Pi.neg_apply, Pi.smul_apply, smul_eq_mul, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:900:17: warning: This simp argument is unused:
+  _root_.neg_add_cancel
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hy, Matrix.mulVec_zero, dotProduct_zero, zero_add] at key
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:900:40: warning: This simp argument is unused:
+  Matrix.mulVec_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hy, _root_.neg_add_cancel, dotProduct_zero, zero_add] at key
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:900:60: warning: This simp argument is unused:
+  dotProduct_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hy, _root_.neg_add_cancel, Matrix.mulVec_zero, zero_add] at key
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:901:4: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hy, _root_.neg_add_cancel, Matrix.mulVec_zero, dotProduct_zero] at key
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:953:70: warning: Try `simp at this` instead of `simpa using this`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:964:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:965:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:968:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:985:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1208:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1238:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:946:12: warning: This simp argument is unused:
+  Matrix.toBlocks₂₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.toBlocks₁₂, Matrix.transpose_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:946:31: warning: This simp argument is unused:
+  Matrix.toBlocks₁₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.toBlocks₂₁, Matrix.transpose_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:949:53: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.toBlocks₂₂, a, Matrix.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:960:8: warning: This simp argument is unused:
+  dotProduct_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Sum.elim_comp_inl, Sum.elim_comp_inr, Matrix.mulVec_zero, zero_add, smul_mulVec, Matrix.one_mulVec,
+    dotProduct, Fin.sum_univ_one, Pi.smul_apply, smul_eq_mul, mul_one, one_mul, Pi.zero_apply, zero_mul,
+    Finset.sum_const_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1070:58: warning: This simp argument is unused:
+  Complex.ofReal_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [β, Complex.ofReal_mul, Complex.ofReal_pow, Complex.ofReal_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1086:27: warning: This simp argument is unused:
+  Complex.I_sq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [β', haiC]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1117:63: warning: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im, Complex.I_re, Complex.I_im,
+    Complex.intCast_re, Complex.intCast_im, zero_mul, one_mul, zero_sub, mul_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1118:14: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im, Complex.I_re, Complex.I_im,
+    Complex.intCast_re, Complex.intCast_im, zero_mul, one_mul, zero_sub, sub_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1230:10: warning: This simp argument is unused:
+  liftC
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [RingHom.mapMatrix_apply] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1118:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1514:37: warning: This simp argument is unused:
+  _root_.neg_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dotProduct, Matrix.mulVec, Finset.univ_eq_empty, Finset.sum_empty, Complex.ofReal_zero, mul_zero,
+    add_zero, Complex.exp_zero, pow_zero, one_mul, Matrix.det_fin_zero, Complex.ofReal_one, Complex.one_cpow]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1558:15: warning: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_mul, Finset.sum_const_zero, mul_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1563:15: warning: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1603:15: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T4MultiVarIdealThetaTransformation.placeOf_inl`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1606:15: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T4MultiVarIdealThetaTransformation.placeOf_inr`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1614:29: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1622:61: warning: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_filter, Finset.mem_univ, true_and, placeOf_inl, Finset.mem_singleton, Sum.inl.injEq,
+    Subtype.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1624:28: warning: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_filter, Finset.mem_univ, true_and, placeOf_inr, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1633:47: warning: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_filter, Finset.mem_univ, true_and, placeOf_inl, Finset.mem_insert, Finset.mem_singleton]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1637:24: warning: This simp argument is unused:
+  Subtype.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_filter, Finset.mem_univ, true_and, placeOf_inr, Finset.mem_insert, Finset.mem_singleton,
+    Sum.inr.injEq, Prod.mk.injEq, Subtype.mk.injEq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1709:25: warning: `Finsupp.coe_finset_sum` has been deprecated: Use `Finsupp.coe_finsetSum` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1712:47: warning: This simp argument is unused:
+  Function.comp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dotProduct, Basis.toMatrix_apply, idealZBasis_apply, zcastR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1763:61: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.diagonal, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1823:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T5HeckeThetaKernel.normAtPlace_unitSMul`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1839:15: warning: This simp argument is unused:
+  Subtype.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inv_smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:1841:15: warning: This simp argument is unused:
+  Subtype.mk.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [smul_inv_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2015:15: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T6TraceDualBridge.multSign_inl`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2018:15: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T6TraceDualBridge.multSign_inr_fst`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2021:15: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T6TraceDualBridge.multSign_inr_snd`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2046:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T6TraceDualBridge.abs_multSign`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2075:46: warning: This simp argument is unused:
+  one_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mult_isReal, Nat.cast_one, pow_one, Finset.prod_const_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2463:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T7ClosedFEWeakPair.multSq_pos`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2466:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T7ClosedFEWeakPair.multSq_unitSqScale_comm`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2529:6: warning: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_apply, Pi.smul_apply, Pi.single_apply, smul_ite, smul_zero, Finset.mem_univ, if_true,
+    ← hk, eq_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2529:26: warning: This simp argument is unused:
+  Finset.mem_univ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_apply, Pi.smul_apply, Pi.single_apply, smul_ite, smul_zero, Finset.sum_ite_eq', if_true,
+    ← hk, eq_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2529:43: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_apply, Pi.smul_apply, Pi.single_apply, smul_ite, smul_zero, Finset.sum_ite_eq',
+    Finset.mem_univ, ← hk, eq_intCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2560:7: warning: Variable name `g` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _g
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2560:9: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2675:10: warning: `continuous_finset_prod` has been deprecated: Use `continuous_finsetProd` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2723:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2746:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2876:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:2949:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3092:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3139:9: warning: Variable name `w` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3293:55: warning: This simp argument is unused:
+  Equiv.piEquivPiSubtypeProd_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Function.comp_apply, Prod.map_fst, Prod.map_snd, id_eq,
+    MeasurableEquiv.piEquivPiSubtypeProd_symm_apply, MeasurableEquiv.piUnique_symm_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3328:41: warning: `ContinuousLinearMap.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3308:61: warning: Variable name `hh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3377:4: warning: `ContinuousLinearMap.one_apply` has been deprecated: Use `one_apply_eq_self` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.one_apply` to `one_apply_eq_self x`).
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3381:68: warning: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3389:15: warning: This simp argument is unused:
+  Set.mem_univ_pi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3583:32: warning: This simp argument is unused:
+  Set.mem_univ_pi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3625:48: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3658:61: warning: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3668:11: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3799:13: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:3920:38: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4213:7: warning: Variable name `g` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _g
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4213:9: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4243:31: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4281:13: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4298:8: warning: This simp argument is unused:
+  Equiv.symm_apply_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hefr_def, Equiv.symm_trans_apply, Equiv.symm_symm, Equiv.arrowCongr_symm, Equiv.refl_symm,
+    Equiv.arrowCongr_apply, Equiv.coe_refl, Function.comp_apply, id_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4346:14: warning: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4385:22: warning: `Measurable.ennreal_tsum` has been deprecated: Use `Measurable.tsum` from `Mathlib.MeasureTheory.Constructions.Polish.Basic` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4421:12: warning: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4426:24: warning: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4431:14: warning: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4571:31: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4582:8: warning: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4656:49: warning: `ofReal_norm_eq_enorm` has been deprecated: Use `ofReal_norm` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4695:13: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4774:52: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.div_re, Complex.mul_re, Complex.natCast_re, Complex.natCast_im, zero_mul, sub_zero,
+    Complex.mul_im, mul_zero, Complex.re_ofNat, Complex.im_ofNat, mul_zero, add_zero, Complex.normSq_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4863:31: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4866:45: warning: `continuous_finset_prod` has been deprecated: Use `continuous_finsetProd` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:4840:30: warning: This simp argument is unused:
+  Set.mem_univ_pi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5016:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_completedDedekindZeta_package.FLT.Gapsw80T8MellinGammaPartialZeta.gapsw80_t8_one_le_multSq`:
+  [NumberField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5132:52: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.div_re, Complex.mul_re, Complex.natCast_re, Complex.natCast_im, zero_mul, sub_zero,
+    Complex.mul_im, mul_zero, Complex.re_ofNat, Complex.im_ofNat, mul_zero, add_zero, Complex.normSq_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5219:31: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5222:45: warning: `continuous_finset_prod` has been deprecated: Use `continuous_finsetProd` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5197:30: warning: This simp argument is unused:
+  Set.mem_univ_pi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5360:13: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5543:2: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5758:5: warning: `Ideal.finite_setOf_absNorm_eq` has been deprecated: Use `Ideal.finite_setOfPred_absNorm_eq` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5757:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5783:21: warning: `Ideal.finite_setOf_absNorm_eq` has been deprecated: Use `Ideal.finite_setOfPred_absNorm_eq` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5792:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5794:29: warning: This simp argument is unused:
+  Nat.card_eq_zero.mpr (Or.inl hE)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LSeries.term_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5802:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:5822:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:6291:4: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:6324:4: warning: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:6942:30: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:7272:10: warning: This simp argument is unused:
+  Complex.ofReal_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.div_re, Complex.ofReal_re, Complex.ofReal_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:7272:30: warning: This simp argument is unused:
+  Complex.div_re
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.ofReal_div, Complex.ofReal_re, Complex.ofReal_im]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:7272:65: warning: This simp argument is unused:
+  Complex.ofReal_im
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.ofReal_div, Complex.div_re, Complex.ofReal_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_completedDedekindZeta_package.lean:7341:2: warning: Unused tactic linter: `push_cast at key ⊢` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:316:6: warning: Variable name `K` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _K
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:344:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.FLT.Gapsw80T10DedekindZetaBridgeA1Discharge.gapsw80_t10_fiberCard`:
+  [S18.HADPkg K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [S18.HADPkg K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:352:5: warning: `Ideal.finite_setOf_absNorm_eq` has been deprecated: Use `Ideal.finite_setOfPred_absNorm_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:351:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:377:21: warning: `Ideal.finite_setOf_absNorm_eq` has been deprecated: Use `Ideal.finite_setOfPred_absNorm_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:358:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.FLT.Gapsw80T10DedekindZetaBridgeA1Discharge.gapsw80_t10_LSeriesSummable_dedekindZeta`:
+  [S18.HADPkg K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [S18.HADPkg K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:386:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:388:29: warning: This simp argument is unused:
+  Nat.card_eq_zero.mpr (Or.inl hE)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LSeries.term_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:396:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:416:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:436:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.FLT.Gapsw80T10DedekindZetaBridgeA1Discharge.gapsw80_t10_discrCoercion`:
+  [S18.HADPkg K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [S18.HADPkg K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:549:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.FLT.Gapsw80T20LambdaLogDerivProductRule.gapsw80_t20_discrBase_ne_zero`:
+  [S18.HADPkg K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [S18.HADPkg K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:794:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.FLT.Gapsw80T29D2d0bNatEulerProductBridge.gapsw80_t29_span_natCast_sup_eq_top`:
+  [NumberField K]
+  [S18.HADPkg K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NumberField K] [S18.HADPkg K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:829:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.FLT.Gapsw80T29D2d0bNatEulerProductBridge.gapsw80_t29_absNorm_span_natCast`:
+  [S18.HADPkg K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [S18.HADPkg K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:965:10: warning: This simp argument is unused:
+  LSeries.term_of_ne_zero one_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [gapsw80_t29_card_absNorm_eq_one K]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:966:6: warning: This simp argument is unused:
+  gapsw80_t29_card_absNorm_eq_one K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LSeries.term_of_ne_zero one_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:1092:5: warning: `Ideal.finite_setOf_absNorm_le` has been deprecated: Use `Ideal.finite_setOfPred_absNorm_le` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:1140:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:1282:0: warning: automatically included section variable(s) unused in theorem `P2MW.S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.FLT.Gapsw80T30D2d0cLocalEulerFactorProof.gapsw80_t30_ne_bot_of_absNorm_pow`:
+  [S18.HADPkg K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [S18.HADPkg K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:2033:8: warning: This simp argument is unused:
+  deriv_const_mul_field
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:2326:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:3213:53: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:3725:82: warning: `ENat.map_coe` has been deprecated: Use `ENat.map_natCast` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4238:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4240:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4244:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4245:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4514:61: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4547:9: warning: `finsum_eq_finset_sum_of_support_subset` has been deprecated: Use `finsum_eq_finsetSum_of_support_subset` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4652:10: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4668:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4669:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4715:42: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4854:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4880:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:4916:6: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5048:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5169:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5213:8: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5276:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5277:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5330:42: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5600:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5621:34: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5640:34: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+P2M/Sol/S_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package.lean:5931:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+P2M/Sol/S_Complex_hasSum_one_div_add_one_sub_one_div_add_eq_digamma_add_eulerMascheroniConstant.lean:55:37: warning: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+P2M/Sol/S_Complex_hasSum_one_div_add_one_sub_one_div_add_eq_digamma_add_eulerMascheroniConstant.lean:316:38: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'NumberField.exists_completedDedekindZeta_package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.exists_poleCleared_zeta_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.exists_zeta_even_order_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_exists_zeta_even_order_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberField.exists_hadamard_logDeriv_expansion_of_completedZeta_package' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.exists_counted_hadamard_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.dedekindZeta_prime_product_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_artin_square_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticHeckeDatum_local_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticHeckeDatum_LFun_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticHeckeDatum_arch_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticHeckeRootNumber_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_idele_nontrivial_normOne_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticLocalTateChar_unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticLocalTateChar_uniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticLocalTateChar_different_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_local_restriction_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_arch_restriction_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_unramified_at_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_local_root_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_finite_root_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_hecke_root_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_completed_zero_of_pinned_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticIdeleClassCharacter_of_artinSymbol_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complex.hasSum_one_div_add_one_sub_one_div_add_eq_digamma_add_eulerMascheroniConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.polygamma_two_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.jet_completionMultiplier_eq_arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.hadamard_derivatives_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.exists_hadamard_jet_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.euler_jet_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_center_zero_or_two_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_of_vanishing_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_factorization_center_of_completion_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.target_positive_even_of_quartic_completion_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.target_of_quartic_pinned_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.center_order_two_of_target_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LanglandsTunnell.HeckeTate.isNicePinned_heckeDatum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_isNicePinned_of_admissible_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.q1_of_principal_ideles_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_principal_ideles_unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.q1_native_unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberField.exists_artinSymbol_principalUnit_eq_prod_of_isConj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.quartic_principal_ideles_unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LanglandsTunnell.HeckeTate.isNicePinned_heckeDatum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_idele_admissible_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_isNicePinned_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.q1_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.q1_center_order_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

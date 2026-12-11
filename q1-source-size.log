@@ -1,0 +1,4 @@
+Located proof spans before shortening: 5320429 bytes.
+After removing comments and every whitespace character (size diagnostic only): 4198042 bytes.
+After additionally deduplicating equal spans: 3554682 bytes.
+The raw 512 KiB limit is 524288 bytes.

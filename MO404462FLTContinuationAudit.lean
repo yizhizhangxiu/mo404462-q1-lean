@@ -1,0 +1,13 @@
+import MO404462FLTContinuation
+import MO404462FLTHadamard
+import MO404462FLTArtinFactor
+import Theorems.Thm_NumberField_exists_hadamard_logDeriv_expansion_of_completedZeta_package
+
+#print axioms NumberField.exists_completedDedekindZeta_package
+#print axioms MO404462Q1.exists_poleCleared_zeta_native
+#print axioms MO404462Q1.exists_zeta_even_order_native
+#print axioms MO404462Q1.target_exists_zeta_even_order_native
+#print axioms NumberField.exists_hadamard_logDeriv_expansion_of_completedZeta_package
+#print axioms MO404462Q1.exists_counted_hadamard_native
+#print axioms MO404462Q1.dedekindZeta_prime_product_native
+#print axioms MO404462Q1.quartic_artin_square_native

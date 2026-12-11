@@ -1,0 +1,19 @@
+import MO404462FLTHeckeCenter
+import MO404462ArtinReciprocity
+
+#print axioms MO404462Q1.quarticHeckeDatum_local_native
+#print axioms MO404462Q1.quarticHeckeDatum_LFun_native
+#print axioms MO404462Q1.quarticHeckeDatum_arch_native
+#print axioms MO404462Q1.quarticHeckeRootNumber_native
+#print axioms MO404462Q1.quartic_idele_nontrivial_normOne_native
+#print axioms MO404462Q1.quarticLocalTateChar_unramified
+#print axioms MO404462Q1.quarticLocalTateChar_uniformizer
+#print axioms MO404462Q1.quarticLocalTateChar_different_product
+#print axioms MO404462Q1.quartic_local_restriction_native
+#print axioms MO404462Q1.quartic_arch_restriction_native
+#print axioms MO404462Q1.quartic_unramified_at_native
+#print axioms MO404462Q1.quartic_local_root_native
+#print axioms MO404462Q1.quartic_finite_root_native
+#print axioms MO404462Q1.quartic_hecke_root_native
+#print axioms MO404462Q1.quartic_completed_zero_of_pinned_native
+#print axioms MO404462Q1.quarticIdeleClassCharacter_of_artinSymbol_sign

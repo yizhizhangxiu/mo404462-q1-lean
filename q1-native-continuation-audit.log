@@ -1,0 +1,44 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'NumberField.exists_completedDedekindZeta_package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.exists_poleCleared_zeta_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.exists_zeta_even_order_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_exists_zeta_even_order_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumberField.exists_hadamard_logDeriv_expansion_of_completedZeta_package' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.exists_counted_hadamard_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.dedekindZeta_prime_product_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_artin_square_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticHeckeDatum_local_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticHeckeDatum_LFun_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticHeckeDatum_arch_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticHeckeRootNumber_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_idele_nontrivial_normOne_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticLocalTateChar_unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticLocalTateChar_uniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticLocalTateChar_different_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_local_restriction_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_arch_restriction_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_unramified_at_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_local_root_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_finite_root_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_hecke_root_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_completed_zero_of_pinned_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quarticIdeleClassCharacter_of_artinSymbol_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Complex.hasSum_one_div_add_one_sub_one_div_add_eq_digamma_add_eulerMascheroniConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.polygamma_two_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.jet_completionMultiplier_eq_arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.hadamard_derivatives_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.exists_hadamard_jet_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.euler_jet_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_center_zero_or_two_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.target_of_vanishing_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.quartic_factorization_center_of_completion_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.target_positive_even_of_quartic_completion_native' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO404462Q1.target_of_quartic_pinned_native' depends on axioms: [propext, Classical.choice, Quot.sound]

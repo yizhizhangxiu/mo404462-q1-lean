@@ -1,0 +1,14 @@
+import MO404462FLTPinnedTarget
+
+#print axioms Complex.hasSum_one_div_add_one_sub_one_div_add_eq_digamma_add_eulerMascheroniConstant
+#print axioms MO404462Q1.polygamma_two_re
+#print axioms MO404462Q1.jet_completionMultiplier_eq_arch
+#print axioms MO404462Q1.hadamard_derivatives_native
+#print axioms MO404462Q1.exists_hadamard_jet_native
+#print axioms MO404462Q1.euler_jet_native
+#print axioms MO404462Q1.target_center_zero_or_two_native
+#print axioms MO404462Q1.target_of_vanishing_native
+#print axioms MO404462Q1.quartic_factorization_center_of_completion_native
+#print axioms MO404462Q1.target_positive_even_of_quartic_completion_native
+#print axioms MO404462Q1.target_of_quartic_pinned_native
+#print axioms MO404462Q1.center_order_two_of_target_native

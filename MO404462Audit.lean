@@ -1,0 +1,21 @@
+import MO404462Bridge
+import MO404462Arch
+import MO404462Mellin
+import MO404462NormalSeries
+
+#print axioms MO404462Q1.hasSum_dedekindZeta_ideals
+#print axioms MO404462Q1.continuation_eqOn
+#print axioms MO404462Q1.isContinuation_zetaOfCompletion
+#print axioms MO404462Q1.zetaOfCompletion_order
+#print axioms MO404462Q1.thetaCompletion_reflect
+#print axioms MO404462Q1.isContinuation_of_thetaMellin
+#print axioms MO404462Q1.hasSum_hadamard_first
+#print axioms MO404462Q1.center_le_zeroSum
+#print axioms MO404462Q1.hasSum_primePowerJet
+#print axioms MO404462Q1.hasSum_primePowerJet_of_locallyUniform
+#print axioms MO404462Q1.hasSum_primePowerJet_of_abscissa
+#print axioms MO404462Q1.primeParts_le_eulerSum
+#print axioms MO404462Q1.jet_archLogDerivative
+#print axioms MO404462Q1.euler_completion_hasSum
+#print axioms MO404462Q1.center_bound_of_expansions
+#print axioms MO404462Q1.target_of_completion

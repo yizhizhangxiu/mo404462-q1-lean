@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking MO404462UnramifiedSign
+Checking MO404462UnramifiedQ1
+'MO404462Q1.quartic_principal_ideles_unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO404462Q1.q1_native_unramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MO404462OfficialShortSolution
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
